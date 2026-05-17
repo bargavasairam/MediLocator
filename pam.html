@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediLocator</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+    <!-- Firebase -->
+    <script type="module">
+
+        import { initializeApp }
+        from "https://www.gstatic.com/firebasejs/12.13.0/firebase-app.js";
+
+        import {
+            getFirestore,
+            collection,
+            getDocs
+        }
+        from "https://www.gstatic.com/firebasejs/12.13.0/firebase-firestore.js";
+
+
+        const firebaseConfig = {
+
+            apiKey: "YOUR_FIREBASE_API_KEY",
+
+            authDomain: "YOUR_PROJECT.firebaseapp.com",
+
+            projectId: "YOUR_PROJECT_ID",
+
+            storageBucket: "YOUR_PROJECT.appspot.com",
+
+            messagingSenderId: "YOUR_SENDER_ID",
+
+            appId: "YOUR_APP_ID"
+        };
+
+        const app = initializeApp(firebaseConfig);
+
+        const db = getFirestore(app);
+
+        window.db = db;
+
+        window.getDocs = getDocs;
+
+        window.collection = collection;
+
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>MediLocator</h1>
+        <p>Find real-time medication availability near you</p>
+    </header>
+
+    <main>
+
+        <button id="locate-btn">
+            📍 Use My Location
+        </button>
+
+        <input 
+            type="text"
+            id="search"
+            placeholder="Enter medicine name..."
+            required
+        >
+
+        <button id="search-btn">
+            Search
+        </button>
+
+        <button onclick="location.href='recent.html'">
+            📜 Recent Searches
+        </button>
+
+        <div id="results"></div>
+
+        <div id="map"></div>
+
+    </main>
+    <script async
+    src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places&callback=initMap">
+    </script>
+    <script type="module" src="pam.js"></script>
+
+</body>
+</html>

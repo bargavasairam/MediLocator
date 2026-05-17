@@ -1,0 +1,86 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0a0f1e; /* Dark background to match logo */
+    text-align: center;
+    color: white; /* Ensures text is visible */
+}
+
+/* Header */
+header {
+    background: #00c8ff; /* Cyan to match logo */
+    color: white;
+    padding: 20px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Logo */
+header img {
+    height: 50px; /* Adjust logo size */
+}
+
+/* Main Content */
+main {
+    margin: 20px;
+}
+
+input[type="text"] {
+    width: 60%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #00c8ff; /* Cyan border */
+    border-radius: 5px;
+    outline: none;
+    background: #1a2238; /* Dark input background */
+    color: white;
+}
+
+button {
+    background: #00c8ff; /* Cyan */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+button:hover {
+    background: #ff3b3b; /* Red accent */
+}
+
+/* Results Section */
+#results {
+    margin-top: 20px;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#results h3 {
+    color: #00c8ff; /* Cyan headings */
+}
+
+#results p {
+    background: #1a2238; /* Dark card background */
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 200, 255, 0.3); /* Cyan glow effect */
+    color: white;
+}
+
+/* Google Map */
+#map {
+    width: 100%;
+    height: 400px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
